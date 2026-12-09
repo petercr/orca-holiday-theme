@@ -1,0 +1,47 @@
+{
+  "manifestVersion": 2,
+  "id": "holiday-theme",
+  "name": "Holiday Theme",
+  "version": "0.1.0",
+  "description": "Cozy holiday-season colors for Orca: Holiday Eve (dark) and Holiday Morning (light), with matching terminal palettes.",
+  "author": {
+    "name": "Peter Cruckshank"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/petercr/orca-holiday-theme",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "The same code shown in Holiday Eve (dark pine with cranberry and gold) and Holiday Morning (snowy cream with evergreen)."
+  },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "holiday-eve",
+        "title": "Holiday Eve (Dark)",
+        "path": "themes/holiday-eve.json"
+      },
+      {
+        "id": "holiday-morning",
+        "title": "Holiday Morning (Light)",
+        "path": "themes/holiday-morning.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "holiday-eve",
+        "title": "Holiday Eve (Dark)",
+        "path": "terminal/holiday-eve.json"
+      },
+      {
+        "id": "holiday-morning",
+        "title": "Holiday Morning (Light)",
+        "path": "terminal/holiday-morning.json"
+      }
+    ]
+  }
+}
