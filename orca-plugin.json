@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "holiday-theme",
   "name": "Holiday Theme",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Cozy holiday-season colors for Orca: Holiday Eve (dark) and Holiday Morning (light), with matching terminal palettes.",
   "author": {
     "name": "Peter Cruckshank"
